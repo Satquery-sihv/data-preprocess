@@ -1,0 +1,158 @@
+{
+  "total_present": 6,
+  "total_missing": 9,
+  "total_files": 54013,
+  "total_size_bytes": 5502275951,
+  "datasets": [
+    {
+      "name": "RSVQA-LR",
+      "category": "vqa",
+      "path": "data/vqa/rsvqa_lr",
+      "exists": true,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "RSVQA-HR",
+      "category": "vqa",
+      "path": "data/vqa/rsvqa_hr",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "RSVQAxBEN",
+      "category": "vqa",
+      "path": "data/vqa/rsvqaxben",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "RSICD",
+      "category": "captioning",
+      "path": "data/captioning/rsicd",
+      "exists": true,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "UCM-Captions",
+      "category": "captioning",
+      "path": "data/captioning/ucm_captions",
+      "exists": true,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "Sydney-Captions",
+      "category": "captioning",
+      "path": "data/captioning/sydney_captions",
+      "exists": true,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 11,
+      "total_size": 354782541
+    },
+    {
+      "name": "EuroSAT",
+      "category": "classification",
+      "path": "data/classification/eurosat",
+      "exists": true,
+      "image_files": 54000,
+      "label_files": 0,
+      "total_files": 54002,
+      "total_size": 5147493410
+    },
+    {
+      "name": "UC Merced",
+      "category": "classification",
+      "path": "data/classification/ucmerced",
+      "exists": true,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "AID",
+      "category": "classification",
+      "path": "data/classification/aid",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "PatternNet",
+      "category": "classification",
+      "path": "data/classification/patternnet",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "LEVIR-CD",
+      "category": "change_detection",
+      "path": "data/change_detection/levir_cd",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "WHU-CD",
+      "category": "change_detection",
+      "path": "data/change_detection/whu_cd",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "ISPRS Vaihingen",
+      "category": "segmentation",
+      "path": "data/segmentation/vaihingen",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "ISPRS Potsdam",
+      "category": "segmentation",
+      "path": "data/segmentation/potsdam",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    },
+    {
+      "name": "Sentinel-2 (India)",
+      "category": "sentinel2",
+      "path": "data/sentinel2/india",
+      "exists": false,
+      "image_files": 0,
+      "label_files": 0,
+      "total_files": 0,
+      "total_size": 0
+    }
+  ]
+}

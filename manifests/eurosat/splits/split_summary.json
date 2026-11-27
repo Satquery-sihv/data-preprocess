@@ -1,0 +1,94 @@
+{
+  "total_images": 27000,
+  "train_count": 18900,
+  "val_count": 4050,
+  "test_count": 4050,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "seed": 42,
+  "classes": {
+    "AnnualCrop": {
+      "total": 3000,
+      "train": 2100,
+      "val": 450,
+      "test": 450,
+      "label": "Annual Agricultural Crops",
+      "category": "Agriculture"
+    },
+    "Forest": {
+      "total": 3000,
+      "train": 2100,
+      "val": 450,
+      "test": 450,
+      "label": "Dense Woodland & Forest",
+      "category": "Vegetation"
+    },
+    "HerbaceousVegetation": {
+      "total": 3000,
+      "train": 2100,
+      "val": 450,
+      "test": 450,
+      "label": "Herbaceous Vegetation & Grassland",
+      "category": "Vegetation"
+    },
+    "Highway": {
+      "total": 2500,
+      "train": 1750,
+      "val": 375,
+      "test": 375,
+      "label": "Highways & Transport Infrastructure",
+      "category": "Infrastructure"
+    },
+    "Industrial": {
+      "total": 2500,
+      "train": 1750,
+      "val": 375,
+      "test": 375,
+      "label": "Industrial Complexes & Commercial Buildings",
+      "category": "Urban"
+    },
+    "Pasture": {
+      "total": 2000,
+      "train": 1400,
+      "val": 300,
+      "test": 300,
+      "label": "Pasture & Grazing Meadow",
+      "category": "Agriculture"
+    },
+    "PermanentCrop": {
+      "total": 2500,
+      "train": 1750,
+      "val": 375,
+      "test": 375,
+      "label": "Permanent Crops, Orchards & Vineyards",
+      "category": "Agriculture"
+    },
+    "Residential": {
+      "total": 3000,
+      "train": 2100,
+      "val": 450,
+      "test": 450,
+      "label": "Residential Housing & Suburban Settlements",
+      "category": "Urban"
+    },
+    "River": {
+      "total": 2500,
+      "train": 1750,
+      "val": 375,
+      "test": 375,
+      "label": "Rivers & Inland Watercourses",
+      "category": "Water"
+    },
+    "SeaLake": {
+      "total": 3000,
+      "train": 2100,
+      "val": 450,
+      "test": 450,
+      "label": "Lakes, Reservoirs & Coastal Water",
+      "category": "Water"
+    }
+  }
+}

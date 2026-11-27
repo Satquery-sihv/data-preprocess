@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Large dataset archives & raw image files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+data/
+raw_data/
+downloads/
+
+# Logs & temp files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

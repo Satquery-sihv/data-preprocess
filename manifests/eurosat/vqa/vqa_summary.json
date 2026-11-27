@@ -1,0 +1,14 @@
+{
+  "total_questions": 81000,
+  "total_images": 27000,
+  "splits": {
+    "train": 56700,
+    "val": 12150,
+    "test": 12150
+  },
+  "question_types": {
+    "land_cover_identification": 27000,
+    "category_classification": 27000,
+    "binary_verification": 27000
+  }
+}
